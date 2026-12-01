@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bf6r5wrfcboo2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_2ubm0"]
+size = Vector3(1, 1, 3)
+
+[node name="Fleet" type="Node3D" unique_id=1544193227]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=77885282]
+mesh = SubResource("BoxMesh_2ubm0")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=272400236]
+transform = Transform3D(1, 0, 0, 0, 0.859066, 0.51186484, 0, -0.51186484, 0.859066, 0, 5.7872415, 4.9627256)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=488235313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8097353, 0)
+light_energy = 16.0
+omni_range = 145.857

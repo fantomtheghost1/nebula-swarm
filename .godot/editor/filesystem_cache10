@@ -1,0 +1,15 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796079892
+fleet.tscn::PackedScene::2802447556958576823::1795841155::0::1::::<><><>0<>0<><>::
+gate.gd::GDScript::6570453271086465251::1796063461::0::1::::Gate<>Node3D<><>0<>0<><>::
+gate.tscn::PackedScene::7517684221386324503::1796063097::0::1::::<><><>0<>0<><>::uid://c0u1n1wu0qrap::::res://gate.gd
+icon.svg::CompressedTexture2D::8299874363012817507::1795837358::1795837365::1::::<><><>0<>0<>15b198375aa61bda07582ebcba954784<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.tscn::PackedScene::6294607285605169217::1796062963::0::1::::<><><>0<>0<><>::uid://c7jig2qv5jdki::::res://levels/level_template.tscn<>uid://dfdvfp4ir7r88::::res://gate.tscn
+track.gd::GDScript::9179756587450727514::1796074653::0::1::::Track<>Node3D<><>0<>0<><>::
+track.tscn::PackedScene::7772060968305164267::1796074901::0::1::::<><><>0<>0<><>::uid://d310iq11ia4iw::::res://track.gd<>uid://dfdvfp4ir7r88::::res://gate.tscn
+track_handler.gd::GDScript::5662771589901100706::1796074901::0::1::::TrackHandler<>Node3D<><>0<>0<><>::
+track_handler.tscn::PackedScene::4676415133020159561::1795840153::0::1::::<><><>0<>0<><>::uid://cmxdax8lqbw2m::::res://track_handler.gd<>uid://diy3ydghmayg6::::res://track.tscn
+::res://classes/::1795837935
+component.gd::GDScript::6404106165986264539::1795837929::0::1::::Component<>Node<><>0<>0<><>::
+::res://levels/::1795841262
+level_template.tscn::PackedScene::7037961658137253552::1795841262::0::1::::<><><>0<>0<><>::uid://b7vj4yman5qjx::::res://track_handler.tscn<>uid://bf6r5wrfcboo2::::res://fleet.tscn

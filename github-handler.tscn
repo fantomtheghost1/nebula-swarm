@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://5wxxa7sxlcmf"]
+
+[ext_resource type="Script" uid="uid://d0bnsdubi8u30" path="res://tools/github-handler.gd" id="1_0clge"]
+
+[node name="GithubHandler" type="Node3D" unique_id=333762120]
+script = ExtResource("1_0clge")

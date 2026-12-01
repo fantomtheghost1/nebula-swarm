@@ -1,0 +1,8 @@
+res://track.tscn
+res://gate.gd
+res://main.tscn
+res://track_handler.tscn
+res://track_handler.gd
+res://track.gd
+res://gate.tscn
+res://levels/level_template.tscn
