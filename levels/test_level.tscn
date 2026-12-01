@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c41lu8nw0s8fd"]
+
+[ext_resource type="Script" uid="uid://bnud3nsbl1soh" path="res://classes/level.gd" id="1_o7f2i"]
+[ext_resource type="PackedScene" uid="uid://c7jig2qv5jdki" path="res://scenes/gate_runner.tscn" id="2_hsexo"]
+
+[node name="TestLevel" type="Node3D" unique_id=2044877555]
+script = ExtResource("1_o7f2i")
+level_name = "Test"
+level_outline = [ExtResource("2_hsexo")]

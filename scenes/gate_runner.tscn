@@ -1,12 +1,52 @@
 [gd_scene format=3 uid="uid://c7jig2qv5jdki"]
 
+[ext_resource type="Script" uid="uid://bdsx72tev8w5x" path="res://scenes/gate_runner.gd" id="1_p7sae"]
 [ext_resource type="PackedScene" uid="uid://b7vj4yman5qjx" path="res://objects/track_handler.tscn" id="1_vgt4e"]
 [ext_resource type="PackedScene" uid="uid://bf6r5wrfcboo2" path="res://objects/fleet.tscn" id="2_skox6"]
 
-[node name="GateRunner" type="Node3D" unique_id=1746847951]
+[sub_resource type="LabelSettings" id="LabelSettings_p7sae"]
+font_size = 38
+
+[node name="GateRunner" type="Node3D" unique_id=1746847951 node_paths=PackedStringArray("time_label")]
+script = ExtResource("1_p7sae")
+gate_runner_time = 30.0
+time_label = NodePath("CanvasLayer/Label")
 
 [node name="TrackHandler" parent="." unique_id=459133893 instance=ExtResource("1_vgt4e")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.633579)
+depth = 0.3
+length = 40.0
 
-[node name="Fleet" parent="." unique_id=1544193227 instance=ExtResource("2_skox6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+[node name="Fleet" parent="." unique_id=1544193227 node_paths=PackedStringArray("track_handler") instance=ExtResource("2_skox6")]
+y_offset = 5.0
+track_handler = NodePath("../TrackHandler")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=434691858]
+
+[node name="VirtualJoystick" type="VirtualJoystick" parent="CanvasLayer" unique_id=478882391]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 10
+joystick_mode = 1
+deadzone_ratio = 0.3
+initial_offset_ratio = Vector2(0.5, 0.9)
+visibility_mode = 1
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1671450758]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Time Remaining: 30"
+label_settings = SubResource("LabelSettings_p7sae")
+horizontal_alignment = 1
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1781950280]
+transform = Transform3D(1, 0, 0, 0, 0.9439993, 0.3299475, 0, -0.3299475, 0.9439993, 0, 12.269902, 13.556124)

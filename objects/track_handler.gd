@@ -1,5 +1,12 @@
 class_name TrackHandler extends Node3D
 
+@export_group("Configurables")
+@export var width : float
+@export var depth : float
+@export var length : float
+@export var move_direction : Vector3
+@export var speed : float
+
 @export_group("References")
 @export var max_tracks: int
 @export var track: PackedScene
@@ -44,6 +51,12 @@ func spawn_track() -> void:
 		return
 	
 	var new_track : Track = track.instantiate()
+	new_track.width = width
+	new_track.depth = depth
+	new_track.length = length
+	new_track.move_direction = move_direction
+	new_track.speed = speed
+	new_track.initialize()
 	
 	if not tracks.is_empty():
 		var last : Track = tracks.back()

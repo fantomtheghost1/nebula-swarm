@@ -7,9 +7,9 @@
 script = ExtResource("1_mll3j")
 width = 30.0
 depth = 0.3
-length = 20.0
+length = 40.0
 move_direction = Vector3(0, 0, -1)
-speed = 20.0
+speed = 40.0
 gate_instance = ExtResource("2_phvr8")
 track_mesh = NodePath("MeshInstance3D")
 

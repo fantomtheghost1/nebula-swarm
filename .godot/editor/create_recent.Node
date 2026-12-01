@@ -1,5 +1,8 @@
-Label3D
 Label
+Node3D
+CanvasLayer
+VirtualJoystick
+Label3D
 MeshInstance3D
 OmniLight3D
 SpotLight3D

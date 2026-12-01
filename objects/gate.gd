@@ -1,7 +1,6 @@
 class_name Gate extends Node3D
 
 enum GateTypes {
-	INACTIVE,
 	GOOD,
 	BAD
 }
@@ -9,8 +8,9 @@ enum GateTypes {
 @export_group("Configurables")
 @export var gate_size : Vector2
 @export var gate_type : GateTypes
-@export var gate_value : int
+@export var gate_text : String
 @export var alpha_val : float
+@export var text_offset : float
 
 @export_group("References")
 @export var mesh_instance : MeshInstance3D
@@ -22,13 +22,13 @@ var gate_color : Color
 func _ready() -> void:
 	if gate_type == GateTypes.GOOD:
 		gate_color = Color.AQUA
+		gate_text = "GOOD"
 	elif gate_type == GateTypes.BAD:
 		gate_color = Color.RED
-	elif gate_type == GateTypes.INACTIVE:
-		mesh_instance.visible = false
-		return
-		
-	label3D.text = label3D.text + str(gate_value)
+		gate_text = "BAD"
+	
+	label3D.position = Vector3(0, gate_size.y + text_offset, 0)
+	label3D.text = gate_text
 	
 	gate_color.a = alpha_val
 	
