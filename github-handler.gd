@@ -6,6 +6,8 @@ extends Node
 @export_tool_button("Commit to Github")
 var run_git: Callable = _run_git_commands
 
+# test
+
 func _run_git_commands():
 	var output = []
 	var path = 'git'
@@ -25,7 +27,6 @@ func _run_git_commands():
 	if exit_code != 0:
 		print_rich("[color=red]Failed with exit code: %s [/color]" % exit_code)
 		
-	
 	output = []
 	path = 'git'
 	arguments = ['push', '-u', 'origin', 'main']
