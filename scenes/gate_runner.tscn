@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://c7jig2qv5jdki"]
 
-[ext_resource type="PackedScene" uid="uid://b7vj4yman5qjx" path="res://track_handler.tscn" id="1_vgt4e"]
-[ext_resource type="PackedScene" uid="uid://bf6r5wrfcboo2" path="res://fleet.tscn" id="2_skox6"]
+[ext_resource type="PackedScene" uid="uid://b7vj4yman5qjx" path="res://objects/track_handler.tscn" id="1_vgt4e"]
+[ext_resource type="PackedScene" uid="uid://bf6r5wrfcboo2" path="res://objects/fleet.tscn" id="2_skox6"]
 
-[node name="LevelTemplate" type="Node3D" unique_id=1746847951]
+[node name="GateRunner" type="Node3D" unique_id=1746847951]
 
 [node name="TrackHandler" parent="." unique_id=459133893 instance=ExtResource("1_vgt4e")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.633579)

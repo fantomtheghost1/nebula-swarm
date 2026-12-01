@@ -6,7 +6,6 @@ class_name Track extends Node3D
 @export var length : float
 @export var move_direction : Vector3
 @export var speed : float
-@export var lifetime : float
 
 @export_group("References")
 @export var gate_instance : PackedScene 
@@ -17,6 +16,7 @@ func _ready() -> void:
 	var mesh := BoxMesh.new()
 	mesh.size = Vector3(width, depth, length)
 	track_mesh.mesh = mesh
+	track_mesh.visible = false
 	
 	var gate_spawn_offset : float = (width / 2) / 2
 	spawn_gate(gate_spawn_offset)

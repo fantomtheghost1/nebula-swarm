@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cvxfi6ja1abr2"]
+
+[ext_resource type="PackedScene" uid="uid://c7jig2qv5jdki" path="res://scenes/gate_runner.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node3D" unique_id=785370793]
+
+[node name="GateRunner" parent="." unique_id=1746847951 instance=ExtResource("1_ig7tw")]

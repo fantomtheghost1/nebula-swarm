@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b7vj4yman5qjx"]
 
-[ext_resource type="Script" uid="uid://cmxdax8lqbw2m" path="res://track_handler.gd" id="1_xk54c"]
-[ext_resource type="PackedScene" uid="uid://diy3ydghmayg6" path="res://track.tscn" id="2_71t56"]
+[ext_resource type="Script" uid="uid://cmxdax8lqbw2m" path="res://objects/track_handler.gd" id="1_xk54c"]
+[ext_resource type="PackedScene" uid="uid://diy3ydghmayg6" path="res://objects/track.tscn" id="2_71t56"]
 
 [node name="TrackHandler" type="Node3D" unique_id=459133893]
 script = ExtResource("1_xk54c")

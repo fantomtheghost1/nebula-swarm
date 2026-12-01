@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dfdvfp4ir7r88"]
 
-[ext_resource type="Script" uid="uid://c0u1n1wu0qrap" path="res://gate.gd" id="1_15vrf"]
+[ext_resource type="Script" uid="uid://c0u1n1wu0qrap" path="res://objects/gate.gd" id="1_15vrf"]
 
 [node name="Gate" type="Node3D" unique_id=202999957 node_paths=PackedStringArray("mesh_instance", "label3D")]
 script = ExtResource("1_15vrf")

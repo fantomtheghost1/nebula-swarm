@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://diy3ydghmayg6"]
 
-[ext_resource type="Script" uid="uid://d310iq11ia4iw" path="res://track.gd" id="1_mll3j"]
-[ext_resource type="PackedScene" uid="uid://dfdvfp4ir7r88" path="res://gate.tscn" id="2_phvr8"]
+[ext_resource type="Script" uid="uid://d310iq11ia4iw" path="res://objects/track.gd" id="1_mll3j"]
+[ext_resource type="PackedScene" uid="uid://dfdvfp4ir7r88" path="res://objects/gate.tscn" id="2_phvr8"]
 
 [node name="Track" type="Node3D" unique_id=85577046 node_paths=PackedStringArray("track_mesh")]
 script = ExtResource("1_mll3j")
@@ -9,8 +9,7 @@ width = 30.0
 depth = 0.3
 length = 20.0
 move_direction = Vector3(0, 0, -1)
-speed = 5.0
-lifetime = 5.0
+speed = 20.0
 gate_instance = ExtResource("2_phvr8")
 track_mesh = NodePath("MeshInstance3D")
 

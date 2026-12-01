@@ -8,3 +8,11 @@ res://gate.tscn
 res://levels/level_template.tscn
 res://github-handler.tscn
 res://github-handler.gd
+res://levels/gate_runner.tscn
+res://classes/level.gd
+res://combat.tscn
+res://combat.gd
+res://fleet.tscn
+res://classes/scoreboard.gd
+res://scenes/gate_runner.tscn
+res://objects/fleet.tscn
