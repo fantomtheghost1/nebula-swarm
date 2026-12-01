@@ -4,4 +4,3 @@
 
 [node name="GithubHandler" type="Node3D" unique_id=333762120]
 script = ExtResource("1_0clge")
-tag_name = "v0.0.1"

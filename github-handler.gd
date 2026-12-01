@@ -46,6 +46,5 @@ func _run_git_commands() -> void:
 	else:
 		print_rich("[color=red]git push failed (exit %s)[/color]" % exit_code)
 	
-	# Reset fields
 	commit_message = ""
 	tag_name = ""
