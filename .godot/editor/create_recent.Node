@@ -1,6 +1,11 @@
+DirectionalLight3D
+WorldEnvironment
+Area3D
+CollisionShape3D
+ColorRect
+CanvasLayer
 Label
 Node3D
-CanvasLayer
 VirtualJoystick
 Label3D
 MeshInstance3D
@@ -8,5 +13,3 @@ OmniLight3D
 SpotLight3D
 Timer
 AreaLight3D
-CollisionShape3D
-Camera3D

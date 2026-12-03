@@ -1,5 +1,7 @@
 class_name TrackHandler extends Node3D
 
+signal gate_entered(atk_bonus)
+
 @export_group("Configurables")
 @export var width : float
 @export var depth : float
@@ -57,6 +59,7 @@ func spawn_track() -> void:
 	new_track.move_direction = move_direction
 	new_track.speed = speed
 	new_track.initialize()
+	new_track.connect("gate_entered", _on_gate_entered)
 	
 	if not tracks.is_empty():
 		var last : Track = tracks.back()
@@ -66,3 +69,6 @@ func spawn_track() -> void:
 	
 	add_child(new_track)
 	tracks.append(new_track)
+
+func _on_gate_entered(atk_bonus : int):
+	gate_entered.emit(atk_bonus)
