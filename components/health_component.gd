@@ -15,7 +15,11 @@ func _ready() -> void:
 	curr_health = max_health
 	curr_shield = max_shield
 
-func take_damage(damage):
+func take_damage(damage, penetration):
+	var pen_damage = damage * penetration
+	curr_health -= pen_damage
+	damage = damage - pen_damage
+	
 	if curr_shield - damage >= 0:
 		curr_shield -= damage
 		return

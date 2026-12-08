@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://bkv4asnuwymdm"]
 
 [ext_resource type="Script" uid="uid://b5pq6xjcx1sqb" path="res://objects/ship.gd" id="1_efag7"]
-[ext_resource type="Script" uid="uid://bq31xrvueqcd1" path="res://components/health_component.gd" id="2_dsjou"]
+[ext_resource type="PackedScene" uid="uid://h702su8j15ki" path="res://components/health_component.tscn" id="2_pagoc"]
+[ext_resource type="PackedScene" uid="uid://d15piiua0t7lo" path="res://components/combat_component.tscn" id="3_fvc0n"]
 
 [node name="Ship" type="Node3D" unique_id=856070775]
 script = ExtResource("1_efag7")
 
-[node name="HealthComponent" type="Node3D" parent="." unique_id=2145168932]
-script = ExtResource("2_dsjou")
+[node name="HealthComponent" parent="." unique_id=757557947 instance=ExtResource("2_pagoc")]
+
+[node name="CombatComponent" parent="." unique_id=1229207071 instance=ExtResource("3_fvc0n")]
 
 [connection signal="destroyed" from="HealthComponent" to="." method="_on_health_component_destroyed"]

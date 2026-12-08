@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d15piiua0t7lo"]
+
+[ext_resource type="Script" uid="uid://bfpxt1tfdngga" path="res://components/combat_component.gd" id="1_tudcg"]
+
+[node name="CombatComponent" type="Node3D" unique_id=1229207071 node_paths=PackedStringArray("cooldown_timer", "charge_timer")]
+script = ExtResource("1_tudcg")
+cooldown_timer = NodePath("CooldownTimer")
+charge_timer = NodePath("ChargeTimer")
+
+[node name="CooldownTimer" type="Timer" parent="." unique_id=1494303627]
+
+[node name="ChargeTimer" type="Timer" parent="." unique_id=851676015]
+
+[connection signal="timeout" from="CooldownTimer" to="." method="_on_cooldown_timer_timeout"]
+[connection signal="timeout" from="ChargeTimer" to="." method="_on_charge_timer_timeout"]

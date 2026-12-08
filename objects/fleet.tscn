@@ -10,6 +10,7 @@ size = Vector3(1, 1, 3)
 
 [node name="Fleet" type="Node3D" unique_id=1544193227]
 script = ExtResource("1_pgkqw")
+lane_change_duration = 0.5
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=77885282]
 mesh = SubResource("BoxMesh_2ubm0")

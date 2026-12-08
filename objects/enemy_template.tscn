@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://x0u2orqgjnl"]
+
+[ext_resource type="Script" uid="uid://cpreadujfh0mh" path="res://objects/enemy_template.gd" id="1_r11o8"]
+[ext_resource type="Script" uid="uid://bq31xrvueqcd1" path="res://components/health_component.gd" id="2_aa4fi"]
+
+[node name="EnemyTemplate" type="Node3D" unique_id=1892493802]
+script = ExtResource("1_r11o8")
+
+[node name="HealthComponent" type="Node3D" parent="." unique_id=465978954]
+script = ExtResource("2_aa4fi")
+max_health = 100
+max_shield = 100
