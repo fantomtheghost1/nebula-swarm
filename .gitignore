@@ -1,0 +1,20 @@
+# Godot
+.godot/
+*.translation
+
+# Blender
+*.blend1
+*.blend2
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Exports / builds
+export/
+builds/
+*.exe
+*.pck
+*.zip
