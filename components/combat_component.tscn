@@ -4,6 +4,16 @@
 
 [node name="CombatComponent" type="Node3D" unique_id=1229207071 node_paths=PackedStringArray("cooldown_timer", "charge_timer")]
 script = ExtResource("1_tudcg")
+damage = null
+penetration = null
+evasion = null
+fire_rate = null
+burst_amount = null
+min_cooldown = null
+max_cooldown = null
+charge_time = null
+weapon_type = null
+weapon_subtype = null
 cooldown_timer = NodePath("CooldownTimer")
 charge_timer = NodePath("ChargeTimer")
 

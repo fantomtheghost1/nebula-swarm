@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="GameData" format=3 uid="uid://cvd1aduyxw8cc"]
+
+[ext_resource type="Script" uid="uid://brrmp5u4ki6oo" path="res://resources/abilities/ability_data.gd" id="1_gvdcw"]
+[ext_resource type="Resource" uid="uid://bd5jlx57bqf10" path="res://resources/abilities/test.tres" id="2_psxlf"]
+[ext_resource type="Script" uid="uid://ma3bgd7b0ysr" path="res://resources/game_data.gd" id="2_wei5n"]
+[ext_resource type="Script" uid="uid://lh3onvyhu7yi" path="res://resources/ships/ship_data.gd" id="3_psxlf"]
+[ext_resource type="Script" uid="uid://d210q23vxycb0" path="res://resources/levels/level_data.gd" id="3_toqvp"]
+[ext_resource type="Resource" uid="uid://d1b52tnd6wer1" path="res://resources/levels/test.tres" id="4_f7poh"]
+[ext_resource type="Resource" uid="uid://b6trqfrsvh3he" path="res://resources/ships/test.tres" id="5_6mipg"]
+[ext_resource type="Resource" uid="uid://ug0hwfwyfgtc" path="res://resources/levels/combat_only.tres" id="5_f7poh"]
+
+[resource]
+script = ExtResource("2_wei5n")
+abilities = Array[ExtResource("1_gvdcw")]([ExtResource("2_psxlf")])
+ships = Array[ExtResource("3_psxlf")]([ExtResource("5_6mipg")])
+levels = Array[ExtResource("3_toqvp")]([ExtResource("4_f7poh"), ExtResource("5_f7poh")])
+metadata/_custom_type_script = "uid://ma3bgd7b0ysr"

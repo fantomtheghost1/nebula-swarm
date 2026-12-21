@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://chv0loiv3ylmb"
+
+[deps]
+
+files=["res://data/levels.level.translation", "res://data/levels.merchant.translation", "res://data/levels.scene.translation"]
+
+source_file="res://data/levels.csv"
+dest_files=["res://data/levels.level.translation", "res://data/levels.merchant.translation", "res://data/levels.scene.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

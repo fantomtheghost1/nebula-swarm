@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://ug0hwfwyfgtc"]
+
+[ext_resource type="PackedScene" uid="uid://cddw73cg6v5ur" path="res://scenes/combat.tscn" id="1_540gx"]
+[ext_resource type="Script" uid="uid://d210q23vxycb0" path="res://resources/levels/level_data.gd" id="1_gbp3u"]
+
+[resource]
+script = ExtResource("1_gbp3u")
+id = 1
+level_name = "Combat Only"
+level_outline = Array[PackedScene]([ExtResource("1_540gx")])
+metadata/_custom_type_script = "uid://d210q23vxycb0"

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://junrxow4kte0"
+
+[deps]
+
+files=["res://data/ships.max.translation", "res://data/ships.speed.translation", "res://data/ships.damage.translation"]
+
+source_file="res://data/ships.csv"
+dest_files=["res://data/ships.max.translation", "res://data/ships.speed.translation", "res://data/ships.damage.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

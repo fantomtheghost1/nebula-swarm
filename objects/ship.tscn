@@ -4,11 +4,21 @@
 [ext_resource type="PackedScene" uid="uid://h702su8j15ki" path="res://components/health_component.tscn" id="2_pagoc"]
 [ext_resource type="PackedScene" uid="uid://d15piiua0t7lo" path="res://components/combat_component.tscn" id="3_fvc0n"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tbgi4"]
+albedo_color = Color(0.7958446, 0.0005531186, 0.8074167, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_05irl"]
+material = SubResource("StandardMaterial3D_tbgi4")
+
 [node name="Ship" type="Node3D" unique_id=856070775]
 script = ExtResource("1_efag7")
 
 [node name="HealthComponent" parent="." unique_id=757557947 instance=ExtResource("2_pagoc")]
 
 [node name="CombatComponent" parent="." unique_id=1229207071 instance=ExtResource("3_fvc0n")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2052468324]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+mesh = SubResource("CylinderMesh_05irl")
 
 [connection signal="destroyed" from="HealthComponent" to="." method="_on_health_component_destroyed"]

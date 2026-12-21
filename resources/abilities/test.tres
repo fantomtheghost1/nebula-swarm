@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AbilityData" format=3 uid="uid://bd5jlx57bqf10"]
+
+[ext_resource type="Script" uid="uid://brrmp5u4ki6oo" path="res://resources/abilities/ability_data.gd" id="1_fxqye"]
+
+[resource]
+script = ExtResource("1_fxqye")
+metadata/_custom_type_script = "uid://brrmp5u4ki6oo"

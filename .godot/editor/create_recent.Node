@@ -1,3 +1,4 @@
+MeshInstance3D
 Node3D
 Camera3D
 Timer
@@ -10,5 +11,4 @@ CanvasLayer
 Label
 VirtualJoystick
 Label3D
-MeshInstance3D
 OmniLight3D

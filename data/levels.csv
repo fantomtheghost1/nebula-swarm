@@ -1,0 +1,2 @@
+id,level_name,merchant_chance,image_path,scene_paths
+0,Test,0.0,,"res://scenes/gate_runner.tscn;res://scenes/combat.tscn"

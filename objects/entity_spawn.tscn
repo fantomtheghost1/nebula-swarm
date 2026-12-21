@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dl4264hsks2aw"]
+
+[ext_resource type="Script" uid="uid://duu3is0ftkcyb" path="res://objects/entity_spawn.gd" id="1_5ohto"]
+
+[node name="EntitySpawn" type="Node3D" unique_id=1849322298]
+script = ExtResource("1_5ohto")

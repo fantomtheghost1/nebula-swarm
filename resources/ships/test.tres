@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ShipData" format=3 uid="uid://b6trqfrsvh3he"]
+
+[ext_resource type="Script" uid="uid://lh3onvyhu7yi" path="res://resources/ships/ship_data.gd" id="1_qhhmt"]
+
+[resource]
+script = ExtResource("1_qhhmt")
+scene_path = "res://objects/ship.tscn"
+metadata/_custom_type_script = "uid://lh3onvyhu7yi"

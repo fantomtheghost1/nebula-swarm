@@ -1,38 +1,33 @@
 class_name Level extends Node
 
-@export_group("Configurables")
-@export var level_name : String
-@export var level_outline : Array[PackedScene]
-@export var merchant_chance : float
-@export var image : Image
-@export var scoreboard : Scoreboard
+@export var level_id : int
+@export var fade_rect : ColorRect
 @export var highest_score : float
 @export var completed : bool
-@export var transition_out_duration : float
-@export var transition_in_duration : float
-@export var atk_bonus_max : int
-
-@export_group("References")
-@export var fade_rect : ColorRect
+@export var transition_out_duration : float = 0.3
+@export var transition_in_duration : float = 0.3
+@export var atk_bonus_max : int = 50
+@export var player_fleet_comp : Array[Resource]
 
 var current_scene : Node3D
 var atk_bonus : int
+var level_data : LevelData
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	start_next_scene()
-		
+	DatabaseHandler.connect("DatabaseReady", _on_database_ready)
+	
 func start_next_scene():
 	if is_instance_valid(current_scene):
 		print('current scene complete! removing...')
-		level_outline.remove_at(0)
+		level_data.level_outline.remove_at(0)
 		current_scene.queue_free()
 		
-	if len(level_outline) == 0:
+	if len(level_data.level_outline) == 0:
 		print("Level complete!")
 		return
 		
-	current_scene = level_outline[0].instantiate()
+	current_scene = level_data.level_outline[0].instantiate()
 	add_child(current_scene)
 	
 	if is_instance_of(current_scene, GateRunner):
@@ -65,3 +60,15 @@ func _on_gate_entered(new_atk_bonus):
 		atk_bonus += new_atk_bonus
 	print("gate entered!")
 	print("bonus: %d" % atk_bonus)
+
+func _on_database_ready():
+	if not DatabaseHandler.database:
+		push_error("Database not found...")
+		return
+	level_data = DatabaseHandler.get_level_by_id(level_id)
+	if level_data:
+		start_next_scene()
+	else:
+		push_error("Level with ID %d not found!" % level_id)
+		return
+		
